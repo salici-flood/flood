@@ -1,0 +1,11 @@
+{
+  "name": "flood-sync-server",
+  "version": "1.0.0",
+  "main": "sync_server.js",
+  "scripts": {
+    "start": "node sync_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
